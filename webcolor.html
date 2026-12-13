@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Document</title>
+    </head>
+    <body>
+        <table id="container"></tablel>
+
+        <script>
+            let container = document.querySelector("#container");
+            // for (let i = 0; i < 8; i++) {
+            // let tr = document.createElement("tr")
+            //     for (let j = 0; j < 8; j++) {
+            //         let td = document.createElement("td")
+            //         if ((i + j) % 2 == 0) {
+            //             td.style="height:10px;width:10px;background-color:white;"
+            //         } else {
+            //             td.style="height:10px;width:10px;background-color:black;"
+            //         }
+            //         tr.appendChild(td)
+            //     }
+            //     container.appendChild(tr)
+                
+            // }
+
+            // container.innerHTML = board;
+
+            let countries = ["nepal", "india", "china", "japan", "korea", "usa", "uk", "france", "germany", "italy", "spain", "portugal", "brazil", "argentina", "chile", "colombia", "peru", "ecuador", "venezuela", "mexico", "canada", "australia", "new zealand", "south africa", "egypt", "morocco", "tunisia", "algeria", "libya", "sudan", "ethiopia", "kenya", "tanzania", "uganda", "zambia", "zimbabwe", "botswana", "namibia", "angola", "mozambique", "madagascar"];
+            let tr;
+            countries.forEach((el,i)=>{
+                if(i%4==0){
+                    tr = document.createElement("tr")
+                    container.appendChild(tr)
+                }
+
+                let td = document.createElement("td")
+                td.innerText=el;
+
+                tr.appendChild(td)
+
+
+            })
+
+
+
+        </script>
+    </body>
+</html>

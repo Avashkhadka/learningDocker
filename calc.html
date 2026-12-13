@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Document</title>
+    </head>
+    <body>
+        <input type="text" readonly id="screen">
+        <br>
+        <button onclick="handleButton('1')">1</button>
+        <button onclick="handleButton('2')">2</button>
+        <button onclick="handleButton('3')">3</button> <br>
+        <button onclick="handleButton('4')">4</button>
+        <button onclick="handleButton('5')">5</button>
+        <button onclick="handleButton('6')">6</button><br>
+        <button onclick="handleButton('7')">7</button>
+        <button onclick="handleButton('8')">8</button>
+        <button onclick="handleButton('9')">9</button><br>
+        <button onclick="handleButton('0')">0</button>
+        <button onclick="handleButton('+')">+</button>
+        <button onclick="handleButton('-')">-</button><br>
+        <button onclick="handleButton('*')">*</button>
+        <button onclick="handleButton('/')">/</button>
+        <button onclick="handleButton('=')">=</button>
+        <script>
+            let exp=""
+            function handleButton(n){
+                if(n=="="){
+                    let res = eval(exp);
+                    exp=res;
+
+                    document.querySelector("#screen").value=exp;
+                    return;
+                }
+
+
+                exp+=n
+                console.log(exp)
+                document.querySelector("#screen").value=exp;
+            }
+
+        </script>
+    </body>
+</html>
